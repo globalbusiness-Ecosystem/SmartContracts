@@ -921,5 +921,5 @@ impl SubscriptionContract {
         1
     }
 }
-
+pub mod re_platform;
 mod test;
